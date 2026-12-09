@@ -43,7 +43,7 @@ from .etl import (
     salvar_por_campus,
 )
 
-__version__ = "0.30.0"
+__version__ = "0.34.0"
 
 __all__ = [
     # etl

@@ -2,7 +2,7 @@
 
 Ferramenta de **ETL e análise das ações de extensão/ensino do SRC/Ifes**
 (Sistema de Registro e Emissão de Certificados). Extrai ações públicas e
-participações (com login), enriquece categorias com IA, consolida tudo e gera
+participações (com login), enriquece categorias com IA (persistidas entre execuções), consolida tudo e gera
 um **painel analítico** publicável.
 
 📊 **Painel do Campus Serra:** https://ifesserra-lab.github.io/src/
@@ -16,7 +16,7 @@ flowchart TD
     A["SRC público<br/>(Playwright)"] -->|src-etl| B["Ações (JSON)"]
     C["SRC autenticado<br/>(Playwright)"] -->|src-etl-part| D["Participações<br/>público-alvo + equipe, por atividade"]
     B --> D
-    B -->|"src-etl-enrich (IA / Mistral)"| E["Categorias vazias preenchidas"]
+    B -->|"src-etl-categorias (reaplicar + inferir, modelo aberto)"| E["Categorias vazias preenchidas<br/>(estado/categorias_inferidas.json)"]
     B --> F
     E --> F
     D --> F["src-etl-consolidate<br/><b>CONSOLIDADO</b> (1 JSON: ação + participações)"]
@@ -95,7 +95,7 @@ cp .env.example .env
 ```
 USER=seu_usuario_src
 PASSWORD=sua_senha_src
-MISTRAL_KEY=sua_chave_mistral     # opcional (enriquecimento de categorias)
+MISTRAL_KEY=sua_chave_mistral     # opcional, só uso local (o CI nunca usa API externa de inferência)
 ```
 
 > Se `USER`/`PASSWORD` não estiverem no `.env`, o ETL busca as credenciais no Infisical em
@@ -142,8 +142,9 @@ src-etl --campus Serra --workers 4 --out data      # paralelo (mais rápido)
 # 2) Participações (público-alvo + equipe) — precisa de login
 src-etl-part --from-index data/serra/_index.json --out data/participacoes --workers 3
 
-# 3) (opcional) Completar categorias vazias com IA
-src-etl-enrich --acoes data/serra --min-conf 0.6
+# 3) Categorias: reaplicar as já inferidas e inferir só as ações novas
+src-etl-categorias reaplicar --acoes data/serra
+src-etl-enrich --acoes data/serra --modo local --min-conf 0.6   # alias de `src-etl-categorias inferir`
 
 # 4) Consolidar ação + participações num único JSON
 src-etl-consolidate --out data/serra_consolidado.json
@@ -160,13 +161,39 @@ src-etl-indicadores --out indicadores.html    # indicadores avançados
 src-etl-vinculadas  --acoes data/serra        # programas guarda-chuva (vínculos)
 ```
 
+## Categorias inferidas (enriquecimento)
+
+As categorias "Grande área" e "Área temática" que o SRC deixa vazias são inferidas por IA a partir de
+título + resumo e **persistidas** em `estado/categorias_inferidas.json` (versionado, sem PII, serialização
+estável; nunca editar à mão). Cada ação é inferida uma única vez: a cada coleta semanal as categorias já
+inferidas são reaplicadas aos dados novos (`reaplicar`, sem modelo) e só as ações novas vão ao modelo.
+Resultado negativo (`INDEFINIDO` ou confiança abaixo de `--min-conf`) também é registrado e não é reenviado.
+Todo campo vazio é inferido quando possível, em qualquer natureza de ação (decisão do mantenedor).
+
+- **Modelo aberto**: `Qwen3-4B Q4_K_M` (Apache-2.0), revisão `bc640142…` e SHA-256 fixados em
+  `config/modelo-aberto.json`, executado pelo runtime `llama.cpp` build `b13098` (MIT) na máquina do mantenedor.
+- **CI (GitHub Actions)**: só `reaplicar` (sem modelo, sem download). **O CI não faz inferência** nem usa
+  API externa (sem `MISTRAL_KEY`); ações novas sem categoria no SRC ficam sem categoria até a próxima
+  inferência local, que commita `estado/categorias_inferidas.json`. Motivo (avaliação de 2026-12-09): só
+  ~5–12 ações/ano dependem do modelo, com precisão de 43–70% contra o rótulo oficial — não compensa
+  baixar 2,5 GB e subir o llama.cpp no runner a cada semana.
+- **Uso local**: `src-etl-categorias modelo baixar` (≈2,5 GB, uma vez), depois `src-etl-enrich --modo local`:
+  usa a Mistral se houver `MISTRAL_KEY` e cai para o modelo local se ela falhar ou não houver chave.
+  `--limite N` (ações tentadas) e `--orcamento-segundos S` limitam a execução.
+- **Código de saída 4**: falha total de inferência (≥1 candidata e nenhuma resposta válida); o pipeline local
+  avisa e segue com as categorias persistidas.
+- **Manutenção**: `seed-historico` (carga inicial a partir do histórico git; dry-run por padrão),
+  `reinferir --acao <id> [--campo ...]` (substitui o resultado de uma ação) e `podar` (remove categorias
+  inválidas/órfãs; dry-run por padrão, só com `--escrever` grava).
+
 ## Comandos
 
 | Comando | O que faz |
 |---|---|
 | `src-etl` | Baixa as ações públicas por campus (Playwright). `--workers` paraleliza. |
 | `src-etl-part` | Público-alvo + equipe de cada atividade (login). `--workers` = N abas, 1 sessão. |
-| `src-etl-enrich` | Preenche "Grande área" / "Área temática" vazias via Mistral (não-destrutivo). |
+| `src-etl-categorias` | Categorias inferidas persistentes: `reaplicar`, `candidatas`, `inferir`, `reinferir`, `seed-historico`, `relatorio`, `validar`, `podar`, `modelo`. |
+| `src-etl-enrich` | Alias de `src-etl-categorias inferir`: preenche "Grande área" / "Área temática" vazias (não-destrutivo). |
 | `src-etl-consolidate` | Junta ação + participações num único JSON. |
 | `src-etl-vinculadas` | Descobre ações filhas (programas guarda-chuva) na fonte oficial. |
 | `src-etl-report` | Relatório-base (HTML agregado). |

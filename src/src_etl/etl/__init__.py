@@ -6,7 +6,7 @@ Módulos:
     detail      — página de detalhe da ação (httpx, sem browser)
     gerenciar   — participações via área autenticada (público-alvo + equipe)
     vinculadas  — vínculos programa -> ações filhas (fonte oficial)
-    enriquecer  — completa categorias vazias via Mistral (não-destrutivo)
+    enriquecer  — fachada: completa categorias vazias (delega a src_etl.categorias)
     consolidar  — une ações + participações num único JSON
     pipeline    — orquestração e pontos de entrada síncronos
 """

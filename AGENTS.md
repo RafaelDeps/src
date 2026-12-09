@@ -96,3 +96,11 @@ playwright install chromium
 - Nunca commitar credenciais nem dados extraídos sensíveis.
 - Testar seletores contra HTML real salvo (fixtures), não só contra site ao vivo.
 - Falhar cedo e alto: erro de schema para o pipeline, não silencia.
+
+## Categorias inferidas persistentes
+
+- Arquivo `estado/categorias_inferidas.json`: versionado, **sem PII**, serialização estável. **Nunca editar à mão**; use a CLI.
+- Modelo aberto `Qwen3-4B Q4_K_M` (Apache-2.0) com `llama.cpp` (MIT); revisão e SHA-256 fixados em `config/modelo-aberto.json`.
+- Comandos de `src-etl-categorias`: `reaplicar`, `candidatas`, `inferir` (alias `src-etl-enrich`), `reinferir`, `seed-historico`, `relatorio`, `validar`, `podar`, `modelo`.
+- Código de saída 4 = falha total de inferência; `--limite` conta ações tentadas.
+- O CI **não chama API externa de inferência** (sem `MISTRAL_KEY`); a Mistral é só opção local.

@@ -717,14 +717,14 @@ def blocos_relatorio(a: dict) -> tuple[str, str]:
         _secao_par(
             "Grande área e área temática",
             ("Grande área do conhecimento", _donut(a["grande_area"]),
-             f'{a["n_ga_inferida"]} categorias inferidas por IA (Mistral) a partir do resumo.',
+             f'{a["n_ga_inferida"]} categorias inferidas por modelo de IA a partir do resumo.',
              "Classificação CNPq da ação (Engenharias, Ciências Humanas etc.). "
              "Como mais da metade dos cadastros originais deixou o campo vazio, as categorias "
-             "faltantes foram deduzidas por IA (Mistral) lendo título + resumo da ação, sempre "
+             "faltantes foram deduzidas por um modelo de IA lendo título + resumo da ação, sempre "
              "escolhendo dentro da tabela oficial e só quando a confiança é ≥ 60%. O valor "
              "original nunca é sobrescrito: a inferência fica marcada no dado como '(inferida)'."),
             ("Área temática principal", _donut(a["area_tematica"]),
-             f'{a["n_at_inferida"]} categorias inferidas por IA (Mistral) a partir do resumo.',
+             f'{a["n_at_inferida"]} categorias inferidas por modelo de IA a partir do resumo.',
              "Área temática da extensão (Educação, Saúde, Cultura, Tecnologia e Produção...), "
              "conforme o dropdown oficial do SRC. Mesma regra da grande área: vazios foram "
              "completados por IA com base no resumo, marcados como inferidos e limitados às "
