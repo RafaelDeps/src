@@ -70,6 +70,28 @@ jobs:
       - name: Vínculos (programas guarda-chuva)
         run: src-etl-vinculadas --acoes data/serra
 
+      # A seção "Produção Acadêmica" (forproex.prod) cruza os extensionistas com este CSV,
+      # versionado no repositório público do Horizon; o export o procura neste caminho.
+      # Não bloqueante: sem o CSV, forproex.prod sai nulo e o resto é exportado normalmente.
+      - name: Baixar produção acadêmica (CSV do Horizon)
+        run: |
+          url=https://raw.githubusercontent.com/ifesserra-lab/horizon_etl/main/output/por_coordenador.csv
+          destino=../horizon/horizon_etl/output
+          tmp="$RUNNER_TEMP/por_coordenador.csv"
+          mkdir -p "$destino"
+          if curl -fsSL --retry 3 --max-time 60 -o "$tmp" "$url" && python - "$tmp" <<'PY'
+          import csv, sys
+          with open(sys.argv[1], encoding="utf-8") as f:
+              linhas = list(csv.DictReader(f))
+          ok = bool(linhas) and all(x["coordenador_norm"] and float(x["fwci"] or 0) >= 0 for x in linhas)
+          sys.exit(0 if ok else 1)
+          PY
+          then
+            mv "$tmp" "$destino/por_coordenador.csv"
+          else
+            echo "::warning title=Produção acadêmica::CSV do Horizon indisponível ou inválido; forproex.prod sairá nulo."
+          fi
+
       - name: Exportar API JSON (docs/api)
         run: |
           src-etl-export \

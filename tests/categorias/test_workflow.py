@@ -60,6 +60,17 @@ def test_commit_nao_inclui_arquivo_de_categorias(texto: str):
     assert "[skip ci]" in texto
 
 
+def test_csv_do_horizon_baixado_antes_do_export_e_nao_bloqueante(texto: str):
+    p = _passo(texto, "Baixar produção acadêmica (CSV do Horizon)")
+    assert "ifesserra-lab/horizon_etl/main/output/por_coordenador.csv" in p
+    assert "curl -fsSL" in p and "::warning" in p
+    # mesmo caminho em que agregar_forproex procura o arquivo
+    forproex = (WORKFLOW.parents[2] / "src/src_etl/dashboard/forproex.py").read_text("utf-8")
+    assert "destino=../horizon/horizon_etl/output" in p
+    assert "../horizon/horizon_etl/output/por_coordenador.csv" in forproex
+    assert texto.index("Baixar produção acadêmica") < texto.index("- name: Exportar API JSON")
+
+
 def test_concorrencia_mantida(texto: str):
     assert "group: atualizar-dados" in texto
     assert "cancel-in-progress: false" in texto
