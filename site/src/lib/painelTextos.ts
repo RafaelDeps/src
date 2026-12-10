@@ -13,8 +13,8 @@ export const PT: Record<string,{sd:string;ex:string}> = {
     "ex": "Quantidade de ações registradas no SRC em cada ano (pela data de cadastro, não pela data de execução). Mostra a tendência histórica de produção do campus. Atenção: o ano corrente sempre parece menor porque ainda está em curso, e quedas em 2020–2021 refletem a pandemia."
   },
   "Grande área e área temática": {
-    "sd": "85 categorias inferidas por IA (Mistral) a partir do resumo.",
-    "ex": "Classificação CNPq da ação (Engenharias, Ciências Humanas etc.). Como mais da metade dos cadastros originais deixou o campo vazio, as categorias faltantes foram deduzidas por IA (Mistral) lendo título + resumo da ação, sempre escolhendo dentro da tabela oficial e só quando a confiança é ≥ 60%. O valor original nunca é sobrescrito: a inferência fica marcada no dado como '(inferida)'."
+    "sd": "Categorias faltantes inferidas por modelo de IA a partir do resumo.",
+    "ex": "Classificação CNPq da ação (Engenharias, Ciências Humanas etc.). Como mais da metade dos cadastros originais deixou o campo vazio, as categorias faltantes foram deduzidas por um modelo de IA lendo título + resumo da ação, sempre escolhendo dentro da tabela oficial e só quando a confiança é ≥ 60%. O valor original nunca é sobrescrito: a inferência fica marcada no dado como '(inferida)'."
   },
   "Top 10 — coordenadores e ações": {
     "sd": "Proponentes mais recorrentes — só ações com participação registrada.",

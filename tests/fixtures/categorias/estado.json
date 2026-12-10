@@ -1,0 +1,112 @@
+{
+  "versao_schema": 1,
+  "registros": [
+    {
+      "acao_id": "1001",
+      "processo": "23158.000001/2020-01",
+      "hash_conteudo": "sha256:fdf4c354cf0c418534639617f30d0f665966661504ce482c75af1aa31fbd96fa",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "ci-modelo-aberto",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-06T06:20:11Z",
+        "confianca": 0.82,
+        "ref_commit": null
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Astrologia aplicada",
+        "motivo": null,
+        "origem": "ci-modelo-aberto",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-06T06:20:11Z",
+        "confianca": 0.82,
+        "ref_commit": null
+      }
+    },
+    {
+      "acao_id": "1002",
+      "processo": "23158.999999/2019-99",
+      "hash_conteudo": "sha256:d40ec562b9537d68e9162bf7dde130abeb0bf62816c1a2ac3a758a35860409e9",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Agrárias",
+        "motivo": null,
+        "origem": "ci-modelo-aberto",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-06T06:20:11Z",
+        "confianca": 0.82,
+        "ref_commit": null
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1003",
+      "processo": "23158.000003/2020-03",
+      "hash_conteudo": "sha256:a2581cc7485ededb22a4db1665db5b6b5c3517f023e3cbb6310c6307fed80ba3",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências da Saúde",
+        "motivo": null,
+        "origem": "ci-modelo-aberto",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-06T06:20:11Z",
+        "confianca": 0.82,
+        "ref_commit": null
+      },
+      "area_tematica": {
+        "status": "negativo",
+        "categoria": null,
+        "motivo": "indefinido",
+        "origem": "modelo-local",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-06T06:20:11Z",
+        "confianca": 0.0,
+        "ref_commit": null
+      }
+    },
+    {
+      "acao_id": "1006",
+      "processo": "23158.000006/2020-06",
+      "hash_conteudo": "sha256:50bdf8b907233825b6c3a16b189d041a6f2060a11076f114e3835c33db131e5a",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Linguística, Letras e Artes",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T00:00:00Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "modelo-local",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-06T06:20:11Z",
+        "confianca": 0.82,
+        "ref_commit": null
+      }
+    },
+    {
+      "acao_id": "9999",
+      "processo": "23158.000999/2010-09",
+      "hash_conteudo": "sha256:e4016a47c2c9c3e990e9239b80df30789dcd22bac43254886b1f16ce501c1286",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Outros",
+        "motivo": null,
+        "origem": "ci-modelo-aberto",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-06T06:20:11Z",
+        "confianca": 0.82,
+        "ref_commit": null
+      },
+      "area_tematica": null
+    }
+  ]
+}

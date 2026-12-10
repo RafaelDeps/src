@@ -1,0 +1,3163 @@
+{
+  "versao_schema": 1,
+  "registros": [
+    {
+      "acao_id": "108",
+      "processo": "23158.000916/2013-02",
+      "hash_conteudo": "sha256:446e3efa565aea6732f6f21fd42c7fbfb0d2b4415e968bbea56a73c495326515",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Trabalho",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "109",
+      "processo": "23158.000917/2013-49",
+      "hash_conteudo": "sha256:770ef3edb7bc962346c353894ff23e79fbe8b0806e2005df7289ca465fc36f40",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "110",
+      "processo": "23158.000918/2013-93",
+      "hash_conteudo": "sha256:58245ce2882489c6fadfe2ae36e0418dc04c7c1773c466618359b2bb77635ca4",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "190",
+      "processo": "23158.000472/2014-88",
+      "hash_conteudo": "sha256:2ee0e5ab73e3916c869d94c10ff90a76eac4f4aa99a8e2cf2ee7725d8a5f9192",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "234",
+      "processo": "23158.000567/2014-01",
+      "hash_conteudo": "sha256:61b793a40e809572c00e30df00ddbe1166ab3017023e3dc93c7ae8927e265b03",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências da Saúde",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Saúde",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "235",
+      "processo": "23158.000623/2014-06",
+      "hash_conteudo": "sha256:998ae0bb82b41bd3e15666dcef3373f9357f9001f96139c15ae9117690471a79",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "236",
+      "processo": "23158.000625/2014-97",
+      "hash_conteudo": "sha256:6b607893434684dbb7eebf82687562f00ef349a32353b6fc721ef2e02b6f3ff6",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "237",
+      "processo": "23158.000626/2014-31",
+      "hash_conteudo": "sha256:3ae0afdd05bd589da04102e826490c17bbd479fc5355e82881a6b170f9b1ae08",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "318",
+      "processo": "23158.000816/2014-59",
+      "hash_conteudo": "sha256:218836834c93a81d3c17c2ebf61e677d486c803dde65e7f729c4b4ef22ad95cf",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "320",
+      "processo": "23158.000836/2014-21",
+      "hash_conteudo": "sha256:7c327a010bded0ce8808a3f59232479828394e01393e500592d57a4e8597428d",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "337",
+      "processo": "23158.000965/2014-18",
+      "hash_conteudo": "sha256:218836834c93a81d3c17c2ebf61e677d486c803dde65e7f729c4b4ef22ad95cf",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "339",
+      "processo": "23158.000984/2014-44",
+      "hash_conteudo": "sha256:c3193faadf1bc17b7ac284bf04222856f4bcc82b816013307390ad9fafdf5517",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "340",
+      "processo": "23158.000968/2014-51",
+      "hash_conteudo": "sha256:ab5fad46f1b05d6ea73c2dba3e656b17d9b655430d56e391066433f81fe5e26f",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "341",
+      "processo": "23158.000967/2014-15",
+      "hash_conteudo": "sha256:ab5fad46f1b05d6ea73c2dba3e656b17d9b655430d56e391066433f81fe5e26f",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "350",
+      "processo": "23158.000694/2014-09",
+      "hash_conteudo": "sha256:c03d6c4fa6e385aef48823a7d0a61c8d2e683aaac6a2e7da32836769bcd98aff",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "374",
+      "processo": "23158.001152/2014-45",
+      "hash_conteudo": "sha256:8ff90d2d233b8eb2c2ae5f1d52c763f7bf76fffb4028ddfc35f0b17027bbbb0d",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "382",
+      "processo": "23158.001156/2014-23",
+      "hash_conteudo": "sha256:58d4f2af86f76b73a793d908e82a90b6d3813e88744b1345060b2e4c264b36ed",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "388",
+      "processo": "23158.001085/2014-69",
+      "hash_conteudo": "sha256:1cb48b2b6bdeb1b95af0ee8eb2c61fc0f2f3d8077973b71c9be55ab77e3469d4",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "391",
+      "processo": "23158.001183/2014-04",
+      "hash_conteudo": "sha256:fb2f79b5c0715b80e9fd37ee368badc4ff20de9176a553e758880b1d805580d4",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "392",
+      "processo": "23158.001196/2014-75",
+      "hash_conteudo": "sha256:df5b9657da4f1a412908daf5b2d414cf72351a543ff3c1553fa3f67177ae0414",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Linguística, Letras e Artes",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "451",
+      "processo": "23158.001171/2014-71",
+      "hash_conteudo": "sha256:e9b700f705d4ea69e4f3f94770adb9fa3bd723f734a5c6ce9831a01cc52f9cb9",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "454",
+      "processo": "23158.000402/2015-19",
+      "hash_conteudo": "sha256:7a5e531547305439560df032fd25cd313b42c4522753f11c9cff42cac661f404",
+      "grande_area": {
+        "status": "negativo",
+        "categoria": null,
+        "motivo": "indefinido",
+        "origem": "modelo-local",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-09T15:56:41Z",
+        "confianca": 0.7,
+        "ref_commit": null
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "465",
+      "processo": "23158.000407/2015-33",
+      "hash_conteudo": "sha256:6f22a5c87b7ca66856a59e1429940ad284b22b4047cc261641a2c707983dc7e4",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Linguística, Letras e Artes",
+        "motivo": null,
+        "origem": "modelo-local",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-09T15:56:49Z",
+        "confianca": 0.8,
+        "ref_commit": null
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "466",
+      "processo": "23158.000372/2015-32",
+      "hash_conteudo": "sha256:82f37aa356f6824d43f389d411da08f654701116bc35cadb069379b1df41013e",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "542",
+      "processo": "23158.000727/2015-93",
+      "hash_conteudo": "sha256:253bdc75813787b584a9d74e4f0a7c041487c542a730779b52f9af56efd17c7e",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "569",
+      "processo": "23158.000717/2015-58",
+      "hash_conteudo": "sha256:47d3d50a3a0b45712a077f89ae5608c97207713b6fc2d1ea0e02307e6e7efaf7",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Trabalho",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "640",
+      "processo": "23158.000470/2015-71",
+      "hash_conteudo": "sha256:c0c7ea68131ce8459ee9e7276ae54b2958b9393e3aadbacce8d467762bf12fb0",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "650",
+      "processo": "23158.000371/2015-98",
+      "hash_conteudo": "sha256:ec74ec73076d1d6ef163d727ca1daa409c465290088d9ce65199b5475a9165ca",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "701",
+      "processo": "23158.000280/2016-33",
+      "hash_conteudo": "sha256:cec4912f71e91cfdf79ef194812b730b408041c107d59214fee6003e186b7f99",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "709",
+      "processo": "23158.000306/2016-43",
+      "hash_conteudo": "sha256:f84fd43a17b7250a70b8966c5e6e332c2de9b8c238220f9e90b94764636c535c",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Comunicação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "769",
+      "processo": "23158.000358/2016-11",
+      "hash_conteudo": "sha256:1be419b6253a751190164d6f0589a6f9aa2ec5688d4146d196ffa3550b940d8c",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "899",
+      "processo": "23158.000680/2016-49",
+      "hash_conteudo": "sha256:80b92c0524e9b946f740ef1dd5142a597254648ebf32c0b8ce71cd5b5793ce59",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "902",
+      "processo": "23158.000650/2016-32",
+      "hash_conteudo": "sha256:7e616624102cb0d185417dc2a50b6448917fad085d9a54f19c92a6d1454881ce",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "903",
+      "processo": "23158.000425/2016-04",
+      "hash_conteudo": "sha256:d0d99407f0708c9af8496224d0cf29da61024e960d52f72181d37972a995cc12",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "912",
+      "processo": "23158.000537/2015-76",
+      "hash_conteudo": "sha256:f2d7619c94e8b94640062ff7cbbc4e1b45b59f481c98a3f67dd1c5fbd407dfa5",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Trabalho",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "916",
+      "processo": "23150.000715/2016-11",
+      "hash_conteudo": "sha256:1b90e0edbb07dad28e4dce62c5fd18bbd4ea520d4ef6a2aa22ae0836a878bd3e",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1106",
+      "processo": "23158.000151/2017-26",
+      "hash_conteudo": "sha256:c0084e8ee8f758a33ff9073ceded8b8498da672641914a686e11aabab1199074",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Linguística, Letras e Artes",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1157",
+      "processo": "23158.000277/2017-08",
+      "hash_conteudo": "sha256:138863c926c595e69767ecc7c73756cfdbd61946031cf0a6c5c36500a3db3ae8",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1175",
+      "processo": "23158.000097/2017-19",
+      "hash_conteudo": "sha256:750728ba51de8978558f26ace94f01dd5d2d902f216a2d30e8a21c90dabfd40b",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1238",
+      "processo": "23158.000398/2017-42",
+      "hash_conteudo": "sha256:f86c0d72e73b255247981ea3dcabcc44a8fe50fe31eea1a8eff0c24439fccfe8",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1261",
+      "processo": "23158.000370/2017-13",
+      "hash_conteudo": "sha256:5cfeded4226f8e8174073d4cd917ad217be04b5ec854e4f0a39cfa5d2f5fc926",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1263",
+      "processo": "23158.000394/2017-64",
+      "hash_conteudo": "sha256:e1439553f7773af1e6a9b32bb7ebb30126875c30620f622970ad569ebaecdc99",
+      "grande_area": {
+        "status": "negativo",
+        "categoria": null,
+        "motivo": "indefinido",
+        "origem": "modelo-local",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-09T15:56:56Z",
+        "confianca": 0.0,
+        "ref_commit": null
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1426",
+      "processo": "23158.001525/2017-21",
+      "hash_conteudo": "sha256:86d42ed81227b3df7e978f797d2c249dd6577c618f5829782835cdafb77255a6",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1546",
+      "processo": "23158.001812/2017-31",
+      "hash_conteudo": "sha256:7addb3f0668a4c3d1caf138ff3dccd32b2a36e921ae2d23adf4b6b4ec52e1bdd",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1591",
+      "processo": "23158.000181/2018-13",
+      "hash_conteudo": "sha256:a9560f214cb90961eb02a18109cfbf0ce528156d23849906762a926f388070dd",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1592",
+      "processo": "23158.000173/2018-77",
+      "hash_conteudo": "sha256:05ba4ffc2a3f6d49189b81b4bf71c51413853504fa84947ada3b0a6713ce552b",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1597",
+      "processo": "23158.000107/2018-05",
+      "hash_conteudo": "sha256:17bdcaee6ea1a76eee8cc0cf6d7364e5ba6d0ba2f239c5fd0d2f056ff87a46d7",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1602",
+      "processo": "23158.000122/2018-45",
+      "hash_conteudo": "sha256:c0084e8ee8f758a33ff9073ceded8b8498da672641914a686e11aabab1199074",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1604",
+      "processo": "23158.000147/2018-49",
+      "hash_conteudo": "sha256:ae7acbf44b92df03c236fb4e485340d773b5d20696c9ab3c8db632740a40549b",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Comunicação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1613",
+      "processo": "23158.000186/2018-46",
+      "hash_conteudo": "sha256:c2c5d94890e5153c83508e309b9061334a4d79677c38cb92d4db735eb76b9a08",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1614",
+      "processo": "23158.000154/2018-41",
+      "hash_conteudo": "sha256:6e8f281d9e4d2110b74bba08bef93d79478ce207efedcc21c71c542998cd621a",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1633",
+      "processo": "23158.000199/2018-15",
+      "hash_conteudo": "sha256:e32627b207597476a2c1efe24317197e4d4ba15d58e2e6ecef016788b21bda1e",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1648",
+      "processo": "23158.000225/2018-13",
+      "hash_conteudo": "sha256:e0f1c5774712e04ccc47779195e5c24240355f8c3b9a41cff577dce28d8df579",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1652",
+      "processo": "23158.000217/2018-69",
+      "hash_conteudo": "sha256:0bb46541824e1208413bc0f870c9f730fe3239ac8265f37f018b147f54365358",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1702",
+      "processo": "23158.000218/2018-11",
+      "hash_conteudo": "sha256:49cd179d642006f0db3a2b8f597bc601286e7fcb2847245cc3f5eaac7aa743a5",
+      "grande_area": {
+        "status": "negativo",
+        "categoria": null,
+        "motivo": "indefinido",
+        "origem": "modelo-local",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-09T15:57:10Z",
+        "confianca": 0.75,
+        "ref_commit": null
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1786",
+      "processo": "23158.001579/2017-96",
+      "hash_conteudo": "sha256:36173b0a98a14fa5380091b97fb81d556bf3d345216d49555a5bb88fe7e15ca2",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1795",
+      "processo": "23158.000386/2018-07",
+      "hash_conteudo": "sha256:40dc3fc8a071ca2ccfac2e5bf3f4592efbee5967411d5b75410bd3a5c2adead6",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1816",
+      "processo": "23158.000452/2018-31",
+      "hash_conteudo": "sha256:be3a98a144c9b600abdd67046e94d753fa44d136e07c5e55c4f6a8bdd6c257cb",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1818",
+      "processo": "23158.000258/2018-55",
+      "hash_conteudo": "sha256:1f477f6dc082b13ecc2a9e950a1522a4a215c932cd4db6710fbd6ddfe5847db1",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1829",
+      "processo": "23158.000341/2017-43",
+      "hash_conteudo": "sha256:26552e53befd7d6c4aea15dd36014434ac1ac7c4786b10e9f567d31dbbca8648",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1831",
+      "processo": "23158.000342/2017-98",
+      "hash_conteudo": "sha256:bfd47cae1cee10d221679dd138785b639d428e2d0e88b18f8c0850279037c47c",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1834",
+      "processo": "23158.000317/2018-95",
+      "hash_conteudo": "sha256:35534a8d1d4c8ff315d648aa5e22de16f77e0b1a928eb318c92b70f742bbb2fe",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências da Saúde",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1838",
+      "processo": "23158.000318/2018-30",
+      "hash_conteudo": "sha256:e7ed6d668eb40509802007eb63db9cdf5b4561506afb3d0abe88ec879eecb998",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1847",
+      "processo": "23158.000316/2018-41",
+      "hash_conteudo": "sha256:20180e8fd635788e617f69fd35e4239cd454cad59563f9b660bd77343fbfdfe5",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências da Saúde",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1883",
+      "processo": "23158.001058/2018-10",
+      "hash_conteudo": "sha256:df83fec23022f37ef204a84ceb4ded34599f2f77aaba5fd9b2142afc8127a8c2",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "1939",
+      "processo": "23158.000471/2018-67",
+      "hash_conteudo": "sha256:67807fb6f606ec653c366c17ebdb9562af62bdd9d726eb9807114d18dba2fa20",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "1945",
+      "processo": "23158.001069/2018-08",
+      "hash_conteudo": "sha256:acc97dff9ea9e0468b50d177de4148080fb2e4ea9e31a69ded3f757122faf060",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "2021",
+      "processo": "23158.001115/2018-61",
+      "hash_conteudo": "sha256:9ba8c21c956842e69839cc5d5035201d5905740e90bc5fae1e219443b41dccbb",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2081",
+      "processo": "23158.001813/2017-85",
+      "hash_conteudo": "sha256:38f45a62fecca65b1bc48cf2051faac9e82d68ee78d0aa72e83c262a7753c751",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2082",
+      "processo": "23158.001039/2018-93",
+      "hash_conteudo": "sha256:6a7ee204db125781a4b5f8d345c8db1e0a81728475eec7dc559a1d91bc43fe22",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2107",
+      "processo": "23158.001172/2018-40",
+      "hash_conteudo": "sha256:e5d68d6b8c8f7f97073c75219409201b6559cbe43c5f63c8f69ee6b2232dae67",
+      "grande_area": {
+        "status": "negativo",
+        "categoria": null,
+        "motivo": "indefinido",
+        "origem": "modelo-local",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-09T15:57:27Z",
+        "confianca": 0.75,
+        "ref_commit": null
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2268",
+      "processo": "23158.000096/2019-36",
+      "hash_conteudo": "sha256:3c42bb07c97b654e0856f97d4dc346ecd4cd2a4bdd9820677ad64c57ff557e1a",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Comunicação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "2285",
+      "processo": "23158.001690/2018-63",
+      "hash_conteudo": "sha256:0a6e3bcdaddd7f925a9afd2560ed751b2da15c20277f33b146c5d882fe103a70",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2327",
+      "processo": "23158.000145/2019-31",
+      "hash_conteudo": "sha256:7c28f5ab6a9937cf4d35cb738a2c70592deffbabe119b71cf47bb2ae13c77708",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Direitos Humanos e Justiça",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "2328",
+      "processo": "23158.000142/2019-05",
+      "hash_conteudo": "sha256:86c8bdcbaf6e92001f9562eb35a3a2beaa4c7679d160c7d79906cdf38ee004c4",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "2365",
+      "processo": "23158.000104/2019-44",
+      "hash_conteudo": "sha256:c0084e8ee8f758a33ff9073ceded8b8498da672641914a686e11aabab1199074",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "2366",
+      "processo": "23156.000102/2019-55",
+      "hash_conteudo": "sha256:74bb7db2f4a5e29346711a8ea8a720e5c18b7aed2dc67b4cbb3dcff2811027a7",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Meio Ambiente",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "2505",
+      "processo": "23158.001195/2019-35",
+      "hash_conteudo": "sha256:630370e7149e1f2ef5e91d2132360f89c6595bc4fe85f71131ee5f3c37c87a82",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Linguística, Letras e Artes",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2522",
+      "processo": "23158.001292/2019-28",
+      "hash_conteudo": "sha256:d904a2c2b3a0b868d4f8e7225cdc7344ea5616b5473e7fe1f385477a8d58c29c",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "2591",
+      "processo": "23158.001051/2019-89",
+      "hash_conteudo": "sha256:813567ba80a8f019d78ab1ace481fdf41d603a73887249d0fa91c152d1e47c04",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2595",
+      "processo": "23158.001148/2019-91",
+      "hash_conteudo": "sha256:661ef269698367188f747b660d3207e7961a1d5825157e3d0ae39a47f27ca916",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2599",
+      "processo": "23158.001149/2019-36",
+      "hash_conteudo": "sha256:d83459c4d07092260bb79f5a9bd25dcdb108f04c14d8aba629841ca399169db4",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências da Saúde",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2600",
+      "processo": "23158.001150/2019-61",
+      "hash_conteudo": "sha256:55b956a870f3d29a78d1f4714913200ca13ecf4dab52124f0602c4c98c5c3870",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências da Saúde",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2650",
+      "processo": "23158.001498/2019-47",
+      "hash_conteudo": "sha256:751fcabcf8775fa454c8178a8a78b318df508371b2a348f40f9c6901858ee991",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2675",
+      "processo": "23158.001859/2019-97",
+      "hash_conteudo": "sha256:f851be2d13c8c835549be86772dff6c7d79df65fe3dc08bf84012ce64cac4537",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2750",
+      "processo": "23158.002203/2019-24",
+      "hash_conteudo": "sha256:562b3cf92dce73a9bac427eb7b9c749f238abb83d9b12bb6424a3182e949a94d",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Linguística, Letras e Artes",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2773",
+      "processo": "23158.001963/2019-05",
+      "hash_conteudo": "sha256:f4a9df8a5f8235b822b29d6f68696e9597a4ac27f8a8a68889503e170f42e8f7",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2783",
+      "processo": "23158.001983/2019-47",
+      "hash_conteudo": "sha256:c7765bc304edf3375fca1093aa09389be2c6b0a69505a47dc26c4f6c95a86101",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2786",
+      "processo": "23158.002323/2019-82",
+      "hash_conteudo": "sha256:689232a29aa8de478f225107d5f6a7f46a397f0693117e5d1cd2a11b75dc71f8",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2799",
+      "processo": "23158.002392/2019-62",
+      "hash_conteudo": "sha256:bd94023e98352b45cf729b3c7b615d04db572d1febf30ae00999f048eec40d90",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "2823",
+      "processo": "23158.001152/2019-50",
+      "hash_conteudo": "sha256:0b859c33fe1b83c65ad7426ed32664f70e3c8757a3dbcaacb60dedebba527d6d",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2836",
+      "processo": "23158.002614/2019-82",
+      "hash_conteudo": "sha256:e4e639db57e950535b06d735b9cb644084f69539b8e33e9d686053f5ba9f6384",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "2892",
+      "processo": "23158.002590/2019-51",
+      "hash_conteudo": "sha256:5391a353cda60a908c2d9cd20820d9a7219662f0a3ee9b5a1a8ab6a80d134919",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "2913",
+      "processo": "23158.002776/2019-73",
+      "hash_conteudo": "sha256:3409540c8f0cb8ad7b65bbd83e43a57617ad0492b1d41a21caa9b53cc6da511a",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "modelo-local",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-09T15:57:35Z",
+        "confianca": 0.7,
+        "ref_commit": null
+      }
+    },
+    {
+      "acao_id": "2930",
+      "processo": "23158.000371/2020-15",
+      "hash_conteudo": "sha256:e6d3739ef21ecf7686f5a6afcff71698bf05ea88308aba6d5b27641870ef2443",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2931",
+      "processo": "23158.000470/2020-58",
+      "hash_conteudo": "sha256:f851be2d13c8c835549be86772dff6c7d79df65fe3dc08bf84012ce64cac4537",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "2932",
+      "processo": "23158.000471/2020-31",
+      "hash_conteudo": "sha256:d3430b3b9aa2abc8f0a3cd5124c3e21a14ccd19a12e53ae4b9602f47756befdf",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "3021",
+      "processo": "23158.001241/2020-96",
+      "hash_conteudo": "sha256:7895d963888edd94842b25b826f97dbca0ec00ff0a5cec23c4bdd6aa81119ef4",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "3139",
+      "processo": "23158.001230/2020-05",
+      "hash_conteudo": "sha256:56dfb43e9f70d34f57181680243b3ace8b285b38ba8ac0f8d16977e841c678af",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "3140",
+      "processo": "23158.001185/2020-56",
+      "hash_conteudo": "sha256:74858007a2d426704b827598681542728d004ef78767a5f346aa7c3437ea9790",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "3351",
+      "processo": "23158.001492/2021-09",
+      "hash_conteudo": "sha256:c3a3f5cd419aacf158cb8d4bd343a7dcbcb8561c5f4fb1fb6b30528669b1611d",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "3422",
+      "processo": "23158.001821/2021-50",
+      "hash_conteudo": "sha256:688a35323f38fa085e8c44c88b9f11f92e8bf897aff560b31c6e2231e49e9ec0",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "3423",
+      "processo": "23158.001977/2021-09",
+      "hash_conteudo": "sha256:1ef9f8f3e7367c97014596426e3fa4277e7b25d2c1f213257988b8025e267e66",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "3431",
+      "processo": "23158.002189/2021-08",
+      "hash_conteudo": "sha256:2c13bc4bef790b262f692757fda2ef37edf915ad3b7ccc7852e686d6a250bd46",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "3514",
+      "processo": "23158.002617/2021-92",
+      "hash_conteudo": "sha256:79e336452b5dc1a37db82598a3618affa6f2e72397ce7e5ca9949ca0e594df60",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "3526",
+      "processo": "23158.002558/2021-36",
+      "hash_conteudo": "sha256:0b7c67080a1b196643f3d03fd7ed65f152325cbe0f35ee4da2a5fd192d1f832f",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "3553",
+      "processo": "23158.002661/2021-68",
+      "hash_conteudo": "sha256:98f92cb3858b47ba56ffc394f8dfeea408f4e68e3f9d5c9f7167f1a333579b6c",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Linguística, Letras e Artes",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "3567",
+      "processo": "23158.003037/2021-04",
+      "hash_conteudo": "sha256:32820e3aa6bb545874148439bc26a2f231b768be999d55cbf9d84052d4345787",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "3643",
+      "processo": "23158.004223/2021-89",
+      "hash_conteudo": "sha256:fc2b162f2e96db6cea2573b43988c90c082f282f4bd5616cb988c9e449224ab6",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "3647",
+      "processo": "23158.003452/2021-51",
+      "hash_conteudo": "sha256:fa8befa5121264c962cbd7b9a2c22634d1d7295e98092f76f526e7388102f0d4",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Direitos Humanos e Justiça",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "3757",
+      "processo": "23158.001199/2022-19",
+      "hash_conteudo": "sha256:37d65e30b983a30d7a504a8ac82419ef0a1949a156b02357c9dd7bdbd8aa1451",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "3768",
+      "processo": "23158.000491/2022-14",
+      "hash_conteudo": "sha256:27241967df2d8268e1dca9ff429ec4349a3aa72de2717fd9f9c75d86e7f4b21b",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "3871",
+      "processo": "23158.002130/2022-11",
+      "hash_conteudo": "sha256:cabd3aac49accead98ed8b4e862eace4017430b0ad370d7b4b6368d0e8b19cea",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "3946",
+      "processo": "23158.002455/2022-95",
+      "hash_conteudo": "sha256:7606941c4eaf124d47ad0896feb302d43755cfef7fae762a0c9939c91a4957a3",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Direitos Humanos e Justiça",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "3948",
+      "processo": "23158.002486/2022-46",
+      "hash_conteudo": "sha256:5a45fac8bd28e100a59aa1e9ff5811ee06be149d163b53de04254b068ccb4a61",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "3950",
+      "processo": "23158.002424/2022-34",
+      "hash_conteudo": "sha256:89f018e7b7e38b76b365101241738c1557ed51704e182eec83fcc604d14a9626",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "3951",
+      "processo": "23158.002426/2022-23",
+      "hash_conteudo": "sha256:89f018e7b7e38b76b365101241738c1557ed51704e182eec83fcc604d14a9626",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "3952",
+      "processo": "23158.002427/2022-78",
+      "hash_conteudo": "sha256:fdc0c37fa14adce51d6cba8aef02742b2a97bc4f606c91a67d5eba165380df38",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "3954",
+      "processo": "23158.002428/2022-12",
+      "hash_conteudo": "sha256:fdc0c37fa14adce51d6cba8aef02742b2a97bc4f606c91a67d5eba165380df38",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "4033",
+      "processo": "23158.002841/2022-87",
+      "hash_conteudo": "sha256:5b1b66a226dfd2ac2aecc20f261ee3cfa7b51a16974fe35fd3795d2a86e29955",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Agrárias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4034",
+      "processo": "23158.002921/2022-32",
+      "hash_conteudo": "sha256:21db8049acba158c3a6881df31ab6324d2322790d420d8a573b7dd18a3bcca3a",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4051",
+      "processo": "23158.002920/2022-98",
+      "hash_conteudo": "sha256:164e6be5d8c33f94203a9d1f3d21531091f9df5033af5a5e83a2774ebb0bcde1",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências da Saúde",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4064",
+      "processo": "23158.002838/2022-63",
+      "hash_conteudo": "sha256:13599264eb9f102fdf2174ec92926e4e5d765abf2c9b1c1d5a26fdfd5d87d5aa",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "4096",
+      "processo": "23158.003616/2022-68",
+      "hash_conteudo": "sha256:5a45fac8bd28e100a59aa1e9ff5811ee06be149d163b53de04254b068ccb4a61",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "4106",
+      "processo": "23158.003715/2022-40",
+      "hash_conteudo": "sha256:4c91bec3a8d75650a5ef709dd5c67b908a75560c156bdfea563f98279cbe1bef",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "4163",
+      "processo": "23158.002269/2022-56",
+      "hash_conteudo": "sha256:8ef61256fdbdc0711784124ac369be11cf2ecf815fff2234c4a2b496dc623e16",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "4199",
+      "processo": "23158.003816/2022-11",
+      "hash_conteudo": "sha256:ba7a51d683493c21c52bc02f96f3da8f74d6f75ab2c1fe92d7a3de0880d1aefa",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "4204",
+      "processo": "23158.002380/2022-42",
+      "hash_conteudo": "sha256:6bb7313b5a2b25a663c8deb21bac48241d9b95984bd881ef5e3a54ebe4b45179",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "4209",
+      "processo": "23158.004091/2022-88",
+      "hash_conteudo": "sha256:d2763906cabdf75ee8dd413d985cd0f8f07c4348ccfdbe2e41cda959f4a74c57",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4210",
+      "processo": "23158.004090/2022-33",
+      "hash_conteudo": "sha256:8315e43f451d8e5dc5632dac382e6df55b269e683c95c47ccdf3b847475f8e7b",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4215",
+      "processo": "23158.004089/2022-17",
+      "hash_conteudo": "sha256:97d368dbbeba90061211d83484c07276c35ca85f6ba22b4302f43bbfe1d4985d",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4507",
+      "processo": "23158.001802/2023-43",
+      "hash_conteudo": "sha256:59a31278ce5d34b6681bf9b1968bd4f6b68a233e7ebc33d46a8b6616d2e8384f",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Agrárias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4597",
+      "processo": "23158.002326/2023-88",
+      "hash_conteudo": "sha256:35567c5c6c972f47be15b7aa5e8921f5cae9a7a681d7b23d78fc80be5d65af85",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4617",
+      "processo": "23158.002529/2023-74",
+      "hash_conteudo": "sha256:dc59946ef7da0bafba6857498f4b1029dde318e122ba72e1d0da9b70a9a7058c",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "4626",
+      "processo": "23158.002356/2023-94",
+      "hash_conteudo": "sha256:ef7fdff537c0b101453aa584f902235a874203020394339604071b13834a9cfa",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "4655",
+      "processo": "23158.001854/2023-10",
+      "hash_conteudo": "sha256:29d01ba1cddfa073658ce619907b5f733d75323ff48b5ab6fbe0e3742b1eea06",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4659",
+      "processo": "23158.002161/2023-44",
+      "hash_conteudo": "sha256:e58c1b747b03ce8202fae6240fe93457772dec8944d7b274f7559089beb8b0b9",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências da Saúde",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4754",
+      "processo": "23158.002680/2023-11",
+      "hash_conteudo": "sha256:d99816aa0e42b71d1a7d0a69a2508f745779fadfe4f2314e5590b2c91a1fe384",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4808",
+      "processo": "23158.003213/2023-08",
+      "hash_conteudo": "sha256:40ffefbbf20f1a31e9e8b5e39977b1feb1ac929595a4d3633568adee946ec9cd",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4820",
+      "processo": "23158.003498/2023-79",
+      "hash_conteudo": "sha256:90c587194baeba19e6cb2f204a566ebdd65179a52f320dafe28fbe729b735871",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4830",
+      "processo": "23158.003530/2023-16",
+      "hash_conteudo": "sha256:2ee7b9bb23b2140cfe9b2526c902d9181d6c5b15e75997ec0c7e71bd77344f0f",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4846",
+      "processo": "23158.003479/2023-42",
+      "hash_conteudo": "sha256:58238910e8331e71f0a212b0fd985d90b2e0d811cd1e86e17f0f4ea289d9ef78",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "4847",
+      "processo": "23158.003752/2023-39",
+      "hash_conteudo": "sha256:f2108402ee3d52e717db320cdc0d9c71e0d2ddfff7081dd799ecd3b265251faf",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "4867",
+      "processo": "23158.000381/2018-76",
+      "hash_conteudo": "sha256:9850993133d9c878d20bc9cc5afd3765511aca1442d9f9ace5942b4be0a75fe6",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "4894",
+      "processo": "23158.000310/2024-11",
+      "hash_conteudo": "sha256:233ba1c453b216191589219b0ee1c8d68c67f5d6fd22435513821ef6e2e1709c",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "4962",
+      "processo": "23158.000513/2024-16",
+      "hash_conteudo": "sha256:f6796c95a0898bf463044adc2bec5dcf518e0489f27ee1995e7421af87e88a27",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "5016",
+      "processo": "23158.000377/2024-56",
+      "hash_conteudo": "sha256:a129028ffc6e8627a87b5ae3c089a29b8a23927c2e6be8e80006e885dcdeac15",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Linguística, Letras e Artes",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "5065",
+      "processo": "23158.000915/2024-11",
+      "hash_conteudo": "sha256:0fae49a322ae0882851ad7bb58776aad5f1c4901533c5b766e3fefb32c0b411e",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "5086",
+      "processo": "23158.000842/2024-59",
+      "hash_conteudo": "sha256:e7ed892f01f17916856aa9e0b6c2d6dd52fe945c4e02d753b62c6fe00485bc33",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "5138",
+      "processo": "23158.001293/2024-30",
+      "hash_conteudo": "sha256:944ab7b7c7517d8f3e81aa3dd506be7499d297d3823a350cbf01bbb1b6fc210d",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "5184",
+      "processo": "23158.001120/2024-11",
+      "hash_conteudo": "sha256:7402a7f058be81a31b8485c3c8940ac677509a99d9b57123b5bd150fbd8d0763",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "5199",
+      "processo": "23158.001999/2024-00",
+      "hash_conteudo": "sha256:cdd6df08f1dbc19e5ef8dcbace30b471e6e8cda07c636c26b22836027d55f1f7",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Sociais Aplicadas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "5246",
+      "processo": "23158.002181/2024-04",
+      "hash_conteudo": "sha256:ba36ab469e469033284924a3abe1c8e6c473a8518d34d540c1ac9344e7805ee0",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Direitos Humanos e Justiça",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "5258",
+      "processo": "23158.002421/2024-62",
+      "hash_conteudo": "sha256:f62f9e53ba1b2475dac95d7ded81cb0b86d2158acc54722bbe9b05b2a43b289f",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "5406",
+      "processo": "23158.000213/2025-18",
+      "hash_conteudo": "sha256:7657922a7680a2d9fbaad50dcc11ec1d2a3966a61c02a2112afbfc3295f197c3",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "5421",
+      "processo": "23158.000666/2025-36",
+      "hash_conteudo": "sha256:63738737a432166e04cced61c7f5cacf64964dec5ace6867cf189a5d9ba9f9a2",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "5539",
+      "processo": "23158.002525/2024-77",
+      "hash_conteudo": "sha256:b5223d2dadf1c7f37864eb5d1b646406f89267d002842d6d6e88f8b366316785",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "5543",
+      "processo": "23158.000940/2025-77",
+      "hash_conteudo": "sha256:bfeaa94f549dcc0bfffcb420608c913753135bc4280b387d2bbb31d93cdedd83",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Humanas",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "5545",
+      "processo": "23158.000985/2025-41",
+      "hash_conteudo": "sha256:5965d6b344074a391cdeb78b9bcab4156d276b504e57e58cb556d07a34fd7745",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "5546",
+      "processo": "23158.000898/2025-94",
+      "hash_conteudo": "sha256:eee99a7e1a8cd916724e9530fa96fad264dc9d7ad5fd740a44689d1147fd198d",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "5641",
+      "processo": "23158.001715/2025-58",
+      "hash_conteudo": "sha256:b956d7b898118b7802446cf8ee9c323e1f449c680429c49bdae38ce80dd9df4a",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "5667",
+      "processo": "23158.001492/2025-29",
+      "hash_conteudo": "sha256:52cbdc484fa0f2935f701c6e1d288e128b7d5b8a0d9054833019bd846df32f96",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "5677",
+      "processo": "23158.001703/2025-23",
+      "hash_conteudo": "sha256:9b9478abf736d533f0d16f02c3348353d78bc70f37b494556e26cc5e2aabef1a",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "5974",
+      "processo": "23158.003135/2025-03",
+      "hash_conteudo": "sha256:990cf739742b00d660b2da48881441b1118c33a5055353ce9dff93da2b3068f2",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "5988",
+      "processo": "23158.000367/2026-82",
+      "hash_conteudo": "sha256:933819d668c5ad51f35a6baabf872c29e0d0b0f5a32ecbfd2619fe31976dce36",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "5989",
+      "processo": "23158.002189/2025-43",
+      "hash_conteudo": "sha256:701c713254986ce1c4602a86a0c3f0ff1d319adf03d5ee75599e7e7b79a434a8",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "6012",
+      "processo": "23158.002839/2025-51",
+      "hash_conteudo": "sha256:17bdcaee6ea1a76eee8cc0cf6d7364e5ba6d0ba2f239c5fd0d2f056ff87a46d7",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "6059",
+      "processo": "23158.000710/2026-99",
+      "hash_conteudo": "sha256:86ef3f9c07c13230c43f6f22677fb078186fbd4022a28db1d0884dabb1ceadbd",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "6101",
+      "processo": "23158.000967/2026-41",
+      "hash_conteudo": "sha256:19d4a29b676aa7934dac67f45ba0fefd536de41970ce6c25c81d606dbc04003d",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "6104",
+      "processo": "23158.000814/2026-01",
+      "hash_conteudo": "sha256:76a40c762ffca6603a120d558f3811ea93c868d397c099e8aee6235a60889e09",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Engenharias",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "6146",
+      "processo": "23158.001059/2026-74",
+      "hash_conteudo": "sha256:f23dec04bf574fd3caf5b4b350f4f538149a0ed82744eb02d3e55cc89ab1e984",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Cultura",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "6171",
+      "processo": "23158.001457/2026-91",
+      "hash_conteudo": "sha256:3df804dce91f1fe45729c90f1b3e61cbe1a437de6d990bbc4ae118648112cb8c",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "histórica",
+        "modelo": null,
+        "data": "2026-08-30T11:55:11Z",
+        "confianca": null,
+        "ref_commit": "6240c302"
+      }
+    },
+    {
+      "acao_id": "6279",
+      "processo": "23158.002066/2026-93",
+      "hash_conteudo": "sha256:4d286ecdb05ac98cc9e400de528d9d03edea4bf26cbaa9b3ed11b8e5b433ac38",
+      "grande_area": {
+        "status": "positivo",
+        "categoria": "Ciências Exatas e da Terra",
+        "motivo": null,
+        "origem": "modelo-local",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-09T15:57:59Z",
+        "confianca": 0.95,
+        "ref_commit": null
+      },
+      "area_tematica": null
+    },
+    {
+      "acao_id": "6292",
+      "processo": "23158.001837/2026-25",
+      "hash_conteudo": "sha256:6015ca2da0259120fae7d439fa5e360c4f8adc9f66cc14f79cdd1890f9d38218",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Educação",
+        "motivo": null,
+        "origem": "modelo-local",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-09T15:58:22Z",
+        "confianca": 0.95,
+        "ref_commit": null
+      }
+    },
+    {
+      "acao_id": "6297",
+      "processo": "23151.001872/2026-12",
+      "hash_conteudo": "sha256:f669e05269dbb0d5017d3cb8350ce38b9da288174d48dea644050c31bb3efbc9",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Tecnologia e Produção",
+        "motivo": null,
+        "origem": "modelo-local",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-09T15:58:41Z",
+        "confianca": 0.95,
+        "ref_commit": null
+      }
+    },
+    {
+      "acao_id": "6336",
+      "processo": "23158.002256/2026-19",
+      "hash_conteudo": "sha256:c20b9a0dcf6eee0d9decf5eb51104887ab980d0060e53189ed604bba52fe470e",
+      "grande_area": null,
+      "area_tematica": {
+        "status": "positivo",
+        "categoria": "Comunicação",
+        "motivo": null,
+        "origem": "modelo-local",
+        "modelo": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+        "data": "2026-12-09T15:59:01Z",
+        "confianca": 0.95,
+        "ref_commit": null
+      }
+    }
+  ]
+}

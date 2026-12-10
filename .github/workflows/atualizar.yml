@@ -7,7 +7,14 @@ name: Atualização semanal (ETL → dados)
 # Secrets necessários (Settings → Secrets and variables → Actions):
 #   SRC_USER     — login do SRC        (fallback lido por etl/gerenciar.py)
 #   SRC_PASS     — senha do SRC
-#   MISTRAL_KEY  — chave da API Mistral (enriquecimento de categorias)
+#
+# O CI NÃO faz inferência de categorias (nem API externa, nem modelo no runner):
+# ele só REAPLICA as categorias já persistidas em estado/categorias_inferidas.json
+# (versionado) logo após a raspagem. Ações novas sem categoria no SRC ficam sem
+# categoria até o mantenedor inferi-las localmente (scripts/atualizar.sh ou
+# `src-etl-categorias inferir --modo local`), que commita o arquivo atualizado.
+# Decisão de 2026-12-09 (spec 002, FR-009): ~5–12 ações/ano dependeriam do modelo,
+# com precisão de 43–70% — não compensa download de 2,5 GB + llama.cpp no runner.
 #
 # NOTA: os dados de FORMADOS (data/formandos/*.xlsx) contêm PII e NÃO ficam no
 # repositório — logo não estão no runner. As seções que dependem deles
@@ -33,7 +40,6 @@ jobs:
     env:
       SRC_USER: ${{ secrets.SRC_USER }}
       SRC_PASS: ${{ secrets.SRC_PASS }}
-      MISTRAL_KEY: ${{ secrets.MISTRAL_KEY }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -52,11 +58,11 @@ jobs:
       - name: Raspar ações públicas
         run: src-etl --campus Serra --out data --workers 4
 
+      - name: Reaplicar categorias persistidas
+        run: src-etl-categorias reaplicar --acoes data/serra
+
       - name: Raspar participações (login)
         run: src-etl-part --from-index data/serra/_index.json --out data/participacoes --workers 3
-
-      - name: Enriquecer categorias (IA/Mistral)
-        run: src-etl-enrich --acoes data/serra --min-conf 0.6
 
       - name: Consolidar
         run: src-etl-consolidate --out data/serra_consolidado.json
@@ -64,12 +70,37 @@ jobs:
       - name: Vínculos (programas guarda-chuva)
         run: src-etl-vinculadas --acoes data/serra
 
+      # A seção "Produção Acadêmica" (forproex.prod) cruza os extensionistas com este CSV,
+      # versionado no repositório público do Horizon; o export o procura neste caminho.
+      # Não bloqueante: sem o CSV, forproex.prod sai nulo e o resto é exportado normalmente.
+      - name: Baixar produção acadêmica (CSV do Horizon)
+        run: |
+          url=https://raw.githubusercontent.com/ifesserra-lab/horizon_etl/main/output/por_coordenador.csv
+          destino=../horizon/horizon_etl/output
+          tmp="$RUNNER_TEMP/por_coordenador.csv"
+          mkdir -p "$destino"
+          if curl -fsSL --retry 3 --max-time 60 -o "$tmp" "$url" && python - "$tmp" <<'PY'
+          import csv, sys
+          with open(sys.argv[1], encoding="utf-8") as f:
+              linhas = list(csv.DictReader(f))
+          ok = bool(linhas) and all(x["coordenador_norm"] and float(x["fwci"] or 0) >= 0 for x in linhas)
+          sys.exit(0 if ok else 1)
+          PY
+          then
+            mv "$tmp" "$destino/por_coordenador.csv"
+          else
+            echo "::warning title=Produção acadêmica::CSV do Horizon indisponível ou inválido; forproex.prod sairá nulo."
+          fi
+
       - name: Exportar API JSON (docs/api)
         run: |
           src-etl-export \
             --consolidado data/serra_consolidado.json \
             --acoes data/serra --part data/participacoes \
             --formandos data/formandos --out docs
+
+      - name: Validar arquivo de categorias
+        run: src-etl-categorias validar
 
       - name: Commit + push (dispara o deploy)
         run: |
